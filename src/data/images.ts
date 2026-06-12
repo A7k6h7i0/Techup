@@ -1,0 +1,32 @@
+const unsplash = (id: string, w = 800) =>
+  `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w}&q=80`;
+
+export const images = {
+  heroWoman: unsplash("photo-1573496359142-b8d87734a5a2", 800),
+  heroTeam: unsplash("photo-1522071820081-009f0129c71c", 1200),
+  aboutVision: unsplash("photo-1460925895917-afdab827c52f", 800),
+  skillsPerson: unsplash("photo-1507003211169-0a1dd7228f2d", 600),
+  serviceUi: unsplash("photo-1586717791821-3f44a563fa4c", 600),
+  serviceSeo: unsplash("photo-1432888622747-4eb9a8f2d1c8", 600),
+  serviceDev: unsplash("photo-1498050108023-c5249f4df085", 600),
+  serviceSmm: unsplash("photo-1611162616305-c69b3fa7fbe0", 600),
+  ceo: unsplash("photo-1494790108377-be9c29b29330", 500),
+  aboutOffice: unsplash("photo-1497366216548-37526070297c", 1000),
+  contactOffice: unsplash("photo-1497366754035-f200968a6e72", 1000),
+  careersTeam: unsplash("photo-1600880292203-757bb62b4baf", 1000),
+  blog1: unsplash("photo-1600880292203-757bb62b4baf", 768),
+  blog2: unsplash("photo-1552664730-d307ca884978", 768),
+  blog3: unsplash("photo-1553877522-43269d4ea984", 768),
+  blogHero: unsplash("photo-1454165804606-c3d57bc86b40", 1200),
+  singlePost: unsplash("photo-1551434678-e076c223a692", 1200),
+  testimonial1: unsplash("photo-1438761681033-6461ffad8d80", 150),
+  testimonial2: unsplash("photo-1500648767791-00dcc994a43e", 150),
+  testimonial3: unsplash("photo-1472099645785-5658abf4ff4e", 150),
+  testimonial4: unsplash("photo-1534528741775-53994a69daeb", 150),
+  testimonial5: unsplash("photo-1506794778202-cad84cf45f1d", 150),
+  testimonial6: unsplash("photo-1519345182560-61f99d1b4d4b", 150),
+  team1: unsplash("photo-1560250097-0b93528c311a", 400),
+  team2: unsplash("photo-1573497019940-1c28c88b4f3e", 400),
+  team3: unsplash("photo-1519085360753-af0119f7cbe7", 400),
+  team4: unsplash("photo-1580489944761-15a19d654956", 400),
+};
